@@ -72,10 +72,6 @@ flowchart LR
 | **Capacity Services** | IRU and leased wavelength on owned and third-party systems |
 | **Maintenance** | Ship-based repair and planned maintenance contracts |
 
-## Repositories
-
-Our public repositories cover tooling, automation, and open standards work related to submarine cable operations and network infrastructure.
-
 ---
 
 [![Website](https://img.shields.io/badge/sub.co-031634?style=for-the-badge&logo=globe&logoColor=white)](https://sub.co)
