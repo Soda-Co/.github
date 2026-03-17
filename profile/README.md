@@ -44,9 +44,9 @@ flowchart LR
     end
 
     %% Styling
-    classDef au   fill:#031634,color:#fff,stroke:#0a3a52,stroke-width:2px
-    classDef sea  fill:#0e4f6e,color:#fff,stroke:#0a3a52,stroke-width:2px
-    classDef me   fill:#1a5c3a,color:#fff,stroke:#123f27,stroke-width:2px
+    classDef au   fill:#3b82f6,color:#fff,stroke:#1d4ed8,stroke-width:2px
+    classDef sea  fill:#06b6d4,color:#fff,stroke:#0e7490,stroke-width:2px
+    classDef me   fill:#10b981,color:#fff,stroke:#047857,stroke-width:2px
 
     class PER,ADL,MEL,SYD,CCK au
     class SGP,JKT sea
@@ -57,9 +57,9 @@ flowchart LR
 
 | Color | Region |
 |---|---|
-| <span style="display:inline-block;width:1.2em;height:1.2em;background:#031634;border:1px solid #0a3a52;"></span> | Australia landing locations |
-| <span style="display:inline-block;width:1.2em;height:1.2em;background:#0e4f6e;border:1px solid #0a3a52;"></span> | Southeast Asia landing locations |
-| <span style="display:inline-block;width:1.2em;height:1.2em;background:#1a5c3a;border:1px solid #123f27;"></span> | Middle East landing locations |
+| <span style="display:inline-block;width:1.2em;height:1.2em;background:#3b82f6;border:1px solid #1d4ed8;border-radius:3px"></span> | Australia landing locations |
+| <span style="display:inline-block;width:1.2em;height:1.2em;background:#06b6d4;border:1px solid #0e7490;border-radius:3px"></span> | Southeast Asia landing locations |
+| <span style="display:inline-block;width:1.2em;height:1.2em;background:#10b981;border:1px solid #047857;border-radius:3px"></span> | Middle East landing locations |
 
 
 
