@@ -57,9 +57,9 @@ flowchart LR
 
 | Color | Region |
 |---|---|
-| <span style="display:inline-block;width:1.2em;height:1.2em;background:#3b82f6;border:1px solid #1d4ed8;border-radius:3px"></span> | Australia landing locations |
-| <span style="display:inline-block;width:1.2em;height:1.2em;background:#06b6d4;border:1px solid #0e7490;border-radius:3px"></span> | Southeast Asia landing locations |
-| <span style="display:inline-block;width:1.2em;height:1.2em;background:#10b981;border:1px solid #047857;border-radius:3px"></span> | Middle East landing locations |
+| ![](https://placehold.co/16x16/3b82f6/3b82f6.png) | Australia landing locations |
+| ![](https://placehold.co/16x16/06b6d4/06b6d4.png) | Southeast Asia landing locations |
+| ![](https://placehold.co/16x16/10b981/10b981.png) | Middle East landing locations |
 
 
 
